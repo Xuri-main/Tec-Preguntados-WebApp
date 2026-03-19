@@ -1,0 +1,154 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "pregunta": "¿Cuál es el océano más grande del mundo?",
+      "opciones": ["Atlántico", "Pacífico", "Índico"],
+      "correcta": 1
+    },
+    {
+      "id": 2,
+      "pregunta": "¿Quién pintó la Mona Lisa?",
+      "opciones": ["Leonardo da Vinci", "Pablo Picasso", "Vincent van Gogh"],
+      "correcta": 0
+    },
+    {
+      "id": 3,
+      "pregunta": "¿Cuál es el planeta más cercano al Sol?",
+      "opciones": ["Mercurio", "Venus", "Marte"],
+      "correcta": 0
+    },
+    {
+      "id": 4,
+      "pregunta": "¿Cuál es el país más grande del mundo por territorio?",
+      "opciones": ["China", "Rusia", "Estados Unidos"],
+      "correcta": 1
+    },
+    {
+      "id": 5,
+      "pregunta": "¿Cuántos continentes hay en la Tierra?",
+      "opciones": ["5", "6", "7"],
+      "correcta": 2
+    },
+    {
+      "id": 6,
+      "pregunta": "¿Quién escribió 'Don Quijote de la Mancha'?",
+      "opciones": ["Miguel de Cervantes", "Lope de Vega", "Gabriel García Márquez"],
+      "correcta": 0
+    },
+    {
+      "id": 7,
+      "pregunta": "¿Cuál es el metal más ligero?",
+      "opciones": ["Aluminio", "Litio", "Plata"],
+      "correcta": 1
+    },
+    {
+      "id": 8,
+      "pregunta": "¿Qué instrumento mide los terremotos?",
+      "opciones": ["Barómetro", "Sismógrafo", "Termómetro"],
+      "correcta": 1
+    },
+    {
+      "id": 9,
+      "pregunta": "¿Cuál es la capital de Japón?",
+      "opciones": ["Tokio", "Kioto", "Osaka"],
+      "correcta": 0
+    },
+    {
+      "id": 10,
+      "pregunta": "¿Cuántos lados tiene un hexágono?",
+      "opciones": ["5", "6", "7"],
+      "correcta": 1
+    },
+    {
+      "id": 11,
+      "pregunta": "¿Quién formuló la teoría de la relatividad?",
+      "opciones": ["Isaac Newton", "Albert Einstein", "Nikola Tesla"],
+      "correcta": 1
+    },
+    {
+      "id": 12,
+      "pregunta": "¿Cuál es el desierto más grande del mundo?",
+      "opciones": ["Sahara", "Antártico", "Gobi"],
+      "correcta": 1
+    },
+    {
+      "id": 13,
+      "pregunta": "¿Cuál es el idioma más hablado del mundo por número de hablantes nativos?",
+      "opciones": ["Inglés", "Español", "Chino mandarín"],
+      "correcta": 2
+    },
+    {
+      "id": 14,
+      "pregunta": "¿Cuál es el hueso más largo del cuerpo humano?",
+      "opciones": ["Fémur", "Tibia", "Húmero"],
+      "correcta": 0
+    },
+    {
+      "id": 15,
+      "pregunta": "¿Qué gas respiramos principalmente?",
+      "opciones": ["Oxígeno", "Nitrógeno", "Dióxido de carbono"],
+      "correcta": 1
+    },
+    {
+      "id": 16,
+      "pregunta": "¿Cuál es la montaña más alta del mundo?",
+      "opciones": ["K2", "Everest", "Kangchenjunga"],
+      "correcta": 1
+    },
+    {
+      "id": 17,
+      "pregunta": "¿Qué país inventó la pizza?",
+      "opciones": ["Italia", "Francia", "España"],
+      "correcta": 0
+    },
+    {
+      "id": 18,
+      "pregunta": "¿Cuál es el planeta más grande del sistema solar?",
+      "opciones": ["Saturno", "Júpiter", "Neptuno"],
+      "correcta": 1
+    },
+    {
+      "id": 19,
+      "pregunta": "¿En qué continente está Egipto?",
+      "opciones": ["Asia", "África", "Europa"],
+      "correcta": 1
+    },
+    {
+      "id": 20,
+      "pregunta": "¿Qué científico descubrió la gravedad al observar una manzana caer?",
+      "opciones": ["Galileo Galilei", "Isaac Newton", "Stephen Hawking"],
+      "correcta": 1
+    },
+    {
+      "id": 21,
+      "pregunta": "¿Cuál es la capital de Francia?",
+      "opciones": ["París", "Lyon", "Marsella"],
+      "correcta": 0
+    },
+    {
+      "id": 22,
+      "pregunta": "¿Cuántos días tiene un año bisiesto?",
+      "opciones": ["365", "366", "364"],
+      "correcta": 1
+    },
+    {
+      "id": 23,
+      "pregunta": "¿Qué animal es conocido como el rey de la selva?",
+      "opciones": ["Tigre", "León", "Leopardo"],
+      "correcta": 1
+    },
+    {
+      "id": 24,
+      "pregunta": "¿Cuál es el proceso por el cual las plantas producen su alimento?",
+      "opciones": ["Respiración", "Fotosíntesis", "Digestión"],
+      "correcta": 1
+    },
+    {
+      "id": 25,
+      "pregunta": "¿Cuál es el país con mayor población del mundo?",
+      "opciones": ["India", "China", "Estados Unidos"],
+      "correcta": 0
+    }
+  ]
+}

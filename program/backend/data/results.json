@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Allan",
+    "score": 6,
+    "status": "Winner",
+    "date": "8/3/2026, 11:34:46 p. m."
+  },
+  {
+    "name": "Allan",
+    "score": 5,
+    "status": "Loser",
+    "date": "8/3/2026, 11:27:15 p. m."
+  },
+  {
+    "name": "Emilio",
+    "score": 4,
+    "status": "Loser",
+    "date": "8/3/2026, 10:55:18 p. m."
+  }
+]

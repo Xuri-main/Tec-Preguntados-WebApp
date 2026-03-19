@@ -1,0 +1,180 @@
+/**
+ * @file App.css
+ * @description Estilos simplificados para la aplicación Tec-Preguntados.
+ * Diseño minimalista moderno con soporte para temas y transiciones fluidas.
+ * @author [Hernán Funes R.]
+ * @date 8 de marzo, 2026
+ */
+
+/* --- Variables y Temas --- */
+:root {
+  --primary: #6d28d9;
+  --primary-hover: #5b21b6;
+  --success: #10b981;
+  --error: #ef4444;
+  --transition: 0.3s ease;
+}
+
+body.light {
+  --bg: #f3f4f6;
+  --surface: #ffffff;
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+  --border: #e5e7eb;
+}
+
+body.dark {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --border: #334155;
+}
+
+/* --- Base --- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-main);
+  transition: background var(--transition), color var(--transition);
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* --- Contenedor de Pantallas --- */
+.screen-container {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  background: var(--surface);
+  padding: 40px;
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Componentes de UI --- */
+.title { font-size: 2.5rem; font-weight: 800; text-align: center; }
+.subtitle { color: var(--text-muted); text-align: center; margin-bottom: 10px; }
+
+.theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 2;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-main);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* --- Formularios y Botones --- */
+.player-input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 2px solid var(--border);
+  background: var(--surface);
+  color: var(--text-main);
+  outline: none;
+}
+
+.player-input:focus { border-color: var(--primary); }
+
+.primary-button, .secondary-button, .option-button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s;
+  border: none;
+}
+
+.primary-button { background: var(--primary); color: white; }
+.secondary-button, .home-button { background: transparent; color: var(--text-muted); border: 1px solid var(--border); }
+.primary-button:hover, .secondary-button:hover, .home-button:hover { transform: translateY(-2px); opacity: 0.9; }
+.home-button { width: 100%; padding: 14px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: transform 0.2s; }
+
+/* --- Trivial Card y Progreso --- */
+.progress-header { width: 100%; margin-bottom: 10px; }
+.question-counter { font-size: 0.8rem; font-weight: 700; color: var(--text-muted); }
+
+.progress-fill {
+  height: 8px;
+  background: var(--primary);
+  border-radius: 4px;
+  margin-top: 8px;
+  transition: width 0.4s ease;
+}
+
+.question-box { margin: 20px 0; }
+.question-text { font-size: 1.3rem; line-height: 1.4; text-align: center; }
+
+.options-grid { display: flex; flex-direction: column; gap: 12px; }
+.option-button {
+  text-align: left;
+  background: var(--surface);
+  color: var(--text-main);
+  border: 2px solid var(--border);
+}
+
+.option-button:hover { border-color: var(--primary); background: rgba(109, 40, 217, 0.05); }
+
+/* --- Resultados y Historial --- */
+.score-circle {
+  width: 120px;
+  height: 120px;
+  border: 6px solid var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px auto;
+  font-size: 2.5rem;
+  font-weight: 900;
+}
+
+.win-msg { color: var(--success); font-weight: 700; text-align: center; }
+.lose-msg { color: var(--error); font-weight: 700; text-align: center; }
+
+.leaderboard-wrapper { display: flex; flex-direction: column; gap: 10px; max-height: 300px; overflow-y: auto; }
+
+.player-card {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: var(--bg);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+/* Podio */
+.rank-1 { border-left: 4px solid #ffd700; }
+.rank-2 { border-left: 4px solid #c0c0c0; }
+.rank-3 { border-left: 4px solid #cd7f32; }
+
+@media (max-width: 480px) {
+  .screen-container { padding: 25px; }
+  .title { font-size: 1.8rem; }
+}
